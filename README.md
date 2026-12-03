@@ -2,7 +2,7 @@
 
 Top-down 5v5 wasteland sport. Draw paths with the mouse to move your players in real time.
 
-**Play:** https://gravikinesis.github.io/space-ball/
+**Play:** https://gravikinesis.github.io/Space-Ball/
 
 ## Play a friend online
 
